@@ -1,0 +1,41 @@
+{
+  "numeric": {
+    "evaluation": {
+      "significant_digits": 10
+    },
+    "cases": [
+      {
+        "name": "oo2",
+        "parents": [
+          {
+            "l": 2,
+            "n": 0,
+            "mirror": 0,
+            "boundary_condition": "qnm",
+            "parity": "O"
+          },
+          {
+            "l": 2,
+            "n": 0,
+            "mirror": 0,
+            "boundary_condition": "qnm",
+            "parity": "O"
+          }
+        ],
+        "projections": [
+          {
+            "name": "m2_m2",
+            "parent_m": [
+              2,
+              2
+            ]
+          }
+        ],
+        "child": {
+          "l": 4,
+          "parity": "E"
+        }
+      }
+    ]
+  }
+}
